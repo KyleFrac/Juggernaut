@@ -1,0 +1,30 @@
+# Everything under "settings" can also be changed in game: /juggernaut settings
+settings:
+  duration-seconds: 7200
+  glow: true
+  bossbar: true
+  bossbar-color: RED        # PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+  bossbar-style: SOLID      # SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+  tracker: true             # action bar tracker
+  show-distance: true
+  show-direction: true
+  relative-arrow: false     # false = N/NE/E..., true = arrow based on where you're looking
+  sounds: true
+  announce-mace: true
+
+# Edit these here, then run /juggernaut reload. & colour codes work.
+messages:
+  selected: "&e{player} &7has been selected as the Juggernaut. Use &f/juggernaut start &7to begin the hunt."
+  start-title: "&c&l⚔ The hunt for {player} has begun! ⚔"
+  start-info: "&7Everyone has &c{duration} &7to hunt them down!"
+  ended: "&7The Juggernaut hunt has been ended."
+  cleared: "&7The Juggernaut selection has been cleared."
+  survived: "&7Time's up! &c{player}&7 survived the hunt!"
+  death: "&c&l☠ {player} the Juggernaut has fallen!"
+  mace: "&6&l{player} &6has picked up the Mace!"
+  bossbar: "&c&lJUGGERNAUT HUNT &f- &e{time} &7left"
+  tracker: "&c{player} &7is{distance}{direction}"
+  tracker-distance: " &e{distance} &7blocks"
+  tracker-direction: " &b{direction}"
+  tracker-offline: "&c{player} &7is currently offline"
+  tracker-other-world: "&c{player} &7is in another world"

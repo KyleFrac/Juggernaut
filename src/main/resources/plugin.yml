@@ -1,0 +1,14 @@
+name: Juggernaut
+version: 1.0.0
+main: me.juggernaut.JuggernautPlugin
+api-version: '1.21'
+commands:
+  juggernaut:
+    description: Juggernaut Hunt
+    usage: /juggernaut <select|unselect|start|end|status|settings|reload>
+    aliases: [jug]
+    permission: juggernaut.admin
+    permission-message: "§cYou don't have permission to do that."
+permissions:
+  juggernaut.admin:
+    default: op
